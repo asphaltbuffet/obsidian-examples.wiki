@@ -7,4 +7,4 @@
 
 # Content
 * [[Common/Shared|Templates]]
-* [[Periodic Notes|Templates#Periodic Notes]]
+* [[Periodic Notes|Templates#periodic-notes]]
