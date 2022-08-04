@@ -8,7 +8,7 @@ Community plugins may need to be enabled manually. No additional plugins should 
 
 When opening Obsidian for the first time or loading a new vault, select the directory where you have saved/cloned the content of this example vault on your local file system.
 
-⚠️ Updating plugins beyond the [[versions noted|Plugins]] in this example may break functionality.
+⚠️ Updating plugins beyond the [[versions noted|Plugins]] may break functionality.
 
 # Unexpected Behavior
 
